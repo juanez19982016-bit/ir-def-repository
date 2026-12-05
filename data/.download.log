@@ -1,0 +1,8 @@
+2026-12-05 05:50:50,640 [INFO] ============================================================
+2026-12-05 05:50:50,641 [INFO] MEGA DOWNLOADER v3 | tier=catalog | out=explorer/public/data
+2026-12-05 05:50:50,641 [INFO] Repos: 194 | Releases: 13 | Direct ZIPs: 99
+2026-12-05 05:50:50,641 [INFO] Remote: gdrive2:IR_DEF_REPOSITORY
+2026-12-05 05:50:50,641 [INFO] ============================================================
+2026-12-05 05:50:50,641 [INFO] 📊 GENERATING WEB CATALOG (Remote Scan)...
+2026-12-05 05:50:50,641 [INFO]   Running: rclone lsjson -R --hash --no-mimetype gdrive2:IR_DEF_REPOSITORY
+2026-12-05 05:50:52,441 [INFO] ✅ Catalog generated: 50 items. Saved to explorer/public/data/catalog.json
